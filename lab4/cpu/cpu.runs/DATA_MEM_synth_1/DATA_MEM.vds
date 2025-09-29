@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# Vivado v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Mon Apr 14 20:16:34 2025
+# Process ID: 444
+# Current directory: D:/Desk/cod/lab4/cpu/cpu.runs/DATA_MEM_synth_1
+# Command line: vivado.exe -log DATA_MEM.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source DATA_MEM.tcl
+# Log file: D:/Desk/cod/lab4/cpu/cpu.runs/DATA_MEM_synth_1/DATA_MEM.vds
+# Journal file: D:/Desk/cod/lab4/cpu/cpu.runs/DATA_MEM_synth_1\vivado.jou
+# Running On: MateBook, OS: Windows, CPU Frequency: 2419 MHz, CPU Physical cores: 24, Host memory: 25568 MB
+#-----------------------------------------------------------
+source DATA_MEM.tcl -notrace
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: DATA_MEM
+INFO: [IP_Flow 19-6922] IPCACHE: Exporting cached entry c20d944b770edf20 to dir: D:/Desk/cod/lab4/cpu/cpu.runs/DATA_MEM_synth_1
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Desk/cod/lab4/cpu/cpu.cache/ip/2023.1/c/2/c20d944b770edf20/INST_MEM.dcp to D:/Desk/cod/lab4/cpu/cpu.runs/DATA_MEM_synth_1/DATA_MEM.dcp.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Desk/cod/lab4/cpu/cpu.cache/ip/2023.1/c/2/c20d944b770edf20/INST_MEM_sim_netlist.v to D:/Desk/cod/lab4/cpu/cpu.runs/DATA_MEM_synth_1/DATA_MEM_sim_netlist.v.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Desk/cod/lab4/cpu/cpu.cache/ip/2023.1/c/2/c20d944b770edf20/INST_MEM_sim_netlist.vhdl to D:/Desk/cod/lab4/cpu/cpu.runs/DATA_MEM_synth_1/DATA_MEM_sim_netlist.vhdl.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Desk/cod/lab4/cpu/cpu.cache/ip/2023.1/c/2/c20d944b770edf20/INST_MEM_stub.v to D:/Desk/cod/lab4/cpu/cpu.runs/DATA_MEM_synth_1/DATA_MEM_stub.v.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Desk/cod/lab4/cpu/cpu.cache/ip/2023.1/c/2/c20d944b770edf20/INST_MEM_stub.vhdl to D:/Desk/cod/lab4/cpu/cpu.runs/DATA_MEM_synth_1/DATA_MEM_stub.vhdl.
+INFO: [IP_Flow 19-4838] Using cached IP synthesis design for IP DATA_MEM, cache-ID = c20d944b770edf20.
+INFO: [Common 17-206] Exiting Vivado at Mon Apr 14 20:16:42 2025...

@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchPart="xc7a35tfgg484-1" LaunchTime="1744649037" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/TOP.dcp">
+  <File Type="PA-TCL" Name="TOP.tcl"/>
+  <File Type="RDS-PROPCONSTRS" Name="TOP_drc_synth.rpt"/>
+  <File Type="REPORTS-TCL" Name="TOP_reports.tcl"/>
+  <File Type="RDS-RDS" Name="TOP.vds"/>
+  <File Type="RDS-UTIL" Name="TOP_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="TOP_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="TOP.dcp"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="TOP_timing_summary_synth.rpt"/>
+  <File Type="VDS-TIMING-PB" Name="TOP_timing_summary_synth.pb"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/new/ALU.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../new/ALU.v"/>
+        <Attr Name="ImportTime" Val="1744472720"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/new/CPU.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../new/CPU.v"/>
+        <Attr Name="ImportTime" Val="1744640766"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/vsrc/PDU/CPU/CPU_ctrl.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/vsrc/PDU/CPU/CPU_ctrl.v"/>
+        <Attr Name="ImportTime" Val="1744205556"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/vsrc/include/global_config.vh">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/vsrc/include/global_config.vh"/>
+        <Attr Name="ImportTime" Val="1744645429"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+        <Attr Name="IsVisible" Val="1"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/vsrc/PDU/CPU/memory/DMEM.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/vsrc/PDU/CPU/memory/DMEM.v"/>
+        <Attr Name="ImportTime" Val="1744205556"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/vsrc/PDU/CPU/memory/IMEM.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/vsrc/PDU/CPU/memory/IMEM.v"/>
+        <Attr Name="ImportTime" Val="1744205556"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/vsrc/PDU/CPU/memory/MEM_ARBITER.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/vsrc/PDU/CPU/memory/MEM_ARBITER.v"/>
+        <Attr Name="ImportTime" Val="1744205556"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/new/MUX21.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../new/MUX21.v"/>
+        <Attr Name="ImportTime" Val="1744472288"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/new/MUX4of1.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../new/MUX4of1.v"/>
+        <Attr Name="ImportTime" Val="1744471995"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/new/PC_ADD4.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../new/PC_ADD4.v"/>
+        <Attr Name="ImportTime" Val="1744471862"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/new/PC_and.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../new/PC_and.v"/>
+        <Attr Name="ImportTime" Val="1744471953"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/vsrc/PDU/BUS/PDU_BUS.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/vsrc/PDU/BUS/PDU_BUS.v"/>
+        <Attr Name="ImportTime" Val="1744205556"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/vsrc/PDU/MEM/PDU_DMEM.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/vsrc/PDU/MEM/PDU_DMEM.v"/>
+        <Attr Name="ImportTime" Val="1744205556"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/vsrc/PDU/MEM/PDU_IMEM.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/vsrc/PDU/MEM/PDU_IMEM.v"/>
+        <Attr Name="ImportTime" Val="1744205556"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/vsrc/PDU/UART/PDU_UART.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/vsrc/PDU/UART/PDU_UART.v"/>
+        <Attr Name="ImportTime" Val="1744205556"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/vsrc/PDU/Kernel/PDU_kernel.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/vsrc/PDU/Kernel/PDU_kernel.v"/>
+        <Attr Name="ImportTime" Val="1744205556"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/vsrc/PDU/UART/UART_basic/POSEDGE_GEN.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/vsrc/PDU/UART/UART_basic/POSEDGE_GEN.v"/>
+        <Attr Name="ImportTime" Val="1744205556"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/vsrc/PDU/UART/UART_basic/QUEUE.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/vsrc/PDU/UART/UART_basic/QUEUE.v"/>
+        <Attr Name="ImportTime" Val="1744205556"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/new/SL_unit.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../new/SL_unit.v"/>
+        <Attr Name="ImportTime" Val="1744472808"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/vsrc/PDU/UART/UART_basic/UART_RX.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/vsrc/PDU/UART/UART_basic/UART_RX.v"/>
+        <Attr Name="ImportTime" Val="1744205556"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/vsrc/PDU/UART/UART_basic/UART_TX.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/vsrc/PDU/UART/UART_basic/UART_TX.v"/>
+        <Attr Name="ImportTime" Val="1744205556"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/new/branch.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../new/branch.v"/>
+        <Attr Name="ImportTime" Val="1744472789"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/new/decoder.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../new/decoder.v"/>
+        <Attr Name="ImportTime" Val="1744472734"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/new/pc.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../new/pc.v"/>
+        <Attr Name="ImportTime" Val="1744472767"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/new/reg_file.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../new/reg_file.v"/>
+        <Attr Name="ImportTime" Val="1744472191"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/vsrc/TOP.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/vsrc/TOP.v"/>
+        <Attr Name="ImportTime" Val="1744645028"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/PDU-Control/abort.h">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/PDU-Control/abort.h"/>
+        <Attr Name="ImportTime" Val="1744205556"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+        <Attr Name="IsVisible" Val="1"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/PDU-Control/cmd.h">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/PDU-Control/cmd.h"/>
+        <Attr Name="ImportTime" Val="1744205556"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+        <Attr Name="IsVisible" Val="1"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/PDU-Control/uart_io.h">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/PDU-Control/uart_io.h"/>
+        <Attr Name="ImportTime" Val="1744205556"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+        <Attr Name="IsVisible" Val="1"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/PDU-Control/char.h">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/PDU-Control/char.h"/>
+        <Attr Name="ImportTime" Val="1744205556"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+        <Attr Name="IsVisible" Val="1"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/PDU-Control/memory.h">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/PDU-Control/memory.h"/>
+        <Attr Name="ImportTime" Val="1744205556"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+        <Attr Name="IsVisible" Val="1"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/PDU-Control/macros.h">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/PDU-Control/macros.h"/>
+        <Attr Name="ImportTime" Val="1744205556"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+        <Attr Name="IsVisible" Val="1"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4v3/PDU/PDU-Control/mmap.h">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../PDU/PDU-Control/mmap.h"/>
+        <Attr Name="ImportTime" Val="1744205556"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+        <Attr Name="IsVisible" Val="1"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../fib.coe">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="TOP"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PPRDIR/../PDU/impl/XC7A100t-CSG324-1_FPGAOL.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/TOP.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2023"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+</GenRun>

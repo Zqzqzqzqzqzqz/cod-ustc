@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Wed May 14 20:44:05 2025
+# Process ID: 45356
+# Current directory: D:/Desk/cod/lab7/cache/cache.runs/synth_1
+# Command line: vivado.exe -log cache_tb.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source cache_tb.tcl
+# Log file: D:/Desk/cod/lab7/cache/cache.runs/synth_1/cache_tb.vds
+# Journal file: D:/Desk/cod/lab7/cache/cache.runs/synth_1\vivado.jou
+# Running On: MateBook, OS: Windows, CPU Frequency: 2419 MHz, CPU Physical cores: 24, Host memory: 25568 MB
+#-----------------------------------------------------------
+source cache_tb.tcl -notrace

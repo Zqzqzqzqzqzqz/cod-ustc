@@ -1,0 +1,404 @@
+
+*** Running vivado
+    with args -log cache_tb.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source cache_tb.tcl
+
+
+ECHO 处于关闭状态。
+ECHO 处于关闭状态。
+
+****** Vivado v2023.1 (64-bit)
+  **** SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+  **** IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+  **** SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source cache_tb.tcl -notrace
+Command: synth_design -top cache_tb -part xc7a35tfgg484-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 28744
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 906.238 ; gain = 412.016
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'cache_tb' [D:/Desk/cod/lab7/src/cache_tb.v:8]
+WARNING: [Synth 8-85] always block has no event control specified [D:/Desk/cod/lab7/src/cache_tb.v:30]
+INFO: [Synth 8-6157] synthesizing module 'cache' [D:/Desk/cod/lab7/src/simple_cache.v:7]
+	Parameter INDEX_WIDTH bound to: 3 - type: integer 
+	Parameter LINE_OFFSET_WIDTH bound to: 2 - type: integer 
+	Parameter SPACE_OFFSET bound to: 2 - type: integer 
+	Parameter WAY_NUM bound to: 1 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bram' [D:/Desk/cod/lab7/src/bram.v:2]
+	Parameter ADDR_WIDTH bound to: 3 - type: integer 
+	Parameter DATA_WIDTH bound to: 27 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bram' (0#1) [D:/Desk/cod/lab7/src/bram.v:2]
+INFO: [Synth 8-6157] synthesizing module 'bram__parameterized0' [D:/Desk/cod/lab7/src/bram.v:2]
+	Parameter ADDR_WIDTH bound to: 3 - type: integer 
+	Parameter DATA_WIDTH bound to: 128 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bram__parameterized0' (0#1) [D:/Desk/cod/lab7/src/bram.v:2]
+INFO: [Synth 8-226] default block is never used [D:/Desk/cod/lab7/src/simple_cache.v:180]
+INFO: [Synth 8-6155] done synthesizing module 'cache' (0#1) [D:/Desk/cod/lab7/src/simple_cache.v:7]
+INFO: [Synth 8-6157] synthesizing module 'mem' [D:/Desk/cod/lab7/src/mem.v:1]
+	Parameter INDEX_WIDTH bound to: 3 - type: integer 
+	Parameter LINE_OFFSET_WIDTH bound to: 2 - type: integer 
+	Parameter SPACE_OFFSET bound to: 2 - type: integer 
+	Parameter MEM_ADDR_WIDTH bound to: 8 - type: integer 
+	Parameter WAY_NUM bound to: 1 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'mem_bram' [D:/Desk/cod/lab7/src/mem_bram.v:3]
+	Parameter ADDR_WIDTH bound to: 8 - type: integer 
+	Parameter DATA_WIDTH bound to: 128 - type: integer 
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:18]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:19]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:20]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:21]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:22]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:23]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:24]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:25]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:26]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:27]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:28]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:29]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:30]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:31]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:32]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:33]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:34]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:35]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:36]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:37]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:38]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:39]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:40]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:41]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:42]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:43]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:44]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:45]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:46]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:47]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:48]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:49]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:50]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:51]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:52]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:53]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:54]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:55]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:56]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:57]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:58]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:59]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:60]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:61]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:62]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:63]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:64]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:65]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:66]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:67]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:68]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:69]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:70]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:71]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:72]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:73]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:74]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:75]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:76]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:77]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:78]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:79]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:80]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:81]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:82]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:83]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:84]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:85]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:86]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:87]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:88]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:89]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:90]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:91]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:92]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:93]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:94]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:95]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:96]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:97]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:98]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:99]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:100]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:101]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:102]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:103]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:104]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:105]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:106]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:107]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:108]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:109]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:110]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:111]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:112]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:113]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:114]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:115]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:116]
+WARNING: [Synth 8-311] ignoring non-constant assignment in initial block [D:/Desk/cod/lab7/src/mem_bram.v:117]
+INFO: [Common 17-14] Message 'Synth 8-311' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-6155] done synthesizing module 'mem_bram' (0#1) [D:/Desk/cod/lab7/src/mem_bram.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'mem' (0#1) [D:/Desk/cod/lab7/src/mem.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'cache_tb' (0#1) [D:/Desk/cod/lab7/src/cache_tb.v:8]
+WARNING: [Synth 8-6014] Unused sequential element diff_reg was removed.  [D:/Desk/cod/lab7/src/cache_tb.v:69]
+WARNING: [Synth 8-7129] Port mem_addr[31] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[30] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[29] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[28] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[27] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[26] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[25] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[24] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[23] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[22] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[21] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[20] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[19] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[18] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[17] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[16] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[15] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[14] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[13] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[12] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[3] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[2] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[1] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[0] in module mem is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1007.434 ; gain = 513.211
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1007.434 ; gain = 513.211
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tfgg484-1
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a35tfgg484-1
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1007.434 ; gain = 513.211
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-6430] The Block RAM "bram__parameterized0:/ram_reg" may get memory collision error if read and write address collide. Use attribute (* rw_addr_collision= "yes" *) to avoid collision 
+WARNING: [Synth 8-6430] The Block RAM "mem_bram:/ram_reg" may get memory collision error if read and write address collide. Use attribute (* rw_addr_collision= "yes" *) to avoid collision 
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1007.434 ; gain = 513.211
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    6 Bit       Adders := 1     
++---Registers : 
+	              128 Bit    Registers := 2     
+	               32 Bit    Registers := 3     
+	                8 Bit    Registers := 1     
+	                6 Bit    Registers := 1     
+	                3 Bit    Registers := 3     
+	                1 Bit    Registers := 3     
++---RAMs : 
+	              32K Bit	(256 X 128 bit)          RAMs := 1     
+	             1024 Bit	(8 X 128 bit)          RAMs := 1     
+	              216 Bit	(8 X 27 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input  128 Bit        Muxes := 5     
+	   6 Input  128 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 3     
+	   4 Input   32 Bit        Muxes := 2     
+	   6 Input   32 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 2     
+	   2 Input    3 Bit        Muxes := 3     
+	   2 Input    2 Bit        Muxes := 2     
+	   6 Input    1 Bit        Muxes := 9     
+	   2 Input    1 Bit        Muxes := 5     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-6040] Register test_cnt_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-6040] Register test_cnt_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-7129] Port mem_addr[31] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[30] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[29] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[28] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[27] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[26] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[25] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[24] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[23] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[22] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[21] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[20] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[19] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[18] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[17] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[16] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[15] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[14] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[13] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[12] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[3] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[2] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[1] in module mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mem_addr[0] in module mem is either unconnected or has no load
+RAM Pipeline Warning: Read Address Register Found For RAM data_bram/ram_reg. We will not be able to pipeline it. This may degrade performance. 
+RAM Pipeline Warning: Read Address Register Found For RAM data_bram/ram_reg. We will not be able to pipeline it. This may degrade performance. 
+WARNING: [Synth 8-6430] The Block RAM "cache_inst/data_bram/ram_reg" may get memory collision error if read and write address collide. Use attribute (* rw_addr_collision= "yes" *) to avoid collision 
+RAM Pipeline Warning: Read Address Register Found For RAM mem_bram/ram_reg. We will not be able to pipeline it. This may degrade performance. 
+RAM Pipeline Warning: Read Address Register Found For RAM mem_bram/ram_reg. We will not be able to pipeline it. This may degrade performance. 
+RAM Pipeline Warning: Read Address Register Found For RAM data_bram/ram_reg. We will not be able to pipeline it. This may degrade performance. 
+RAM Pipeline Warning: Read Address Register Found For RAM mem_bram/ram_reg. We will not be able to pipeline it. This may degrade performance. 
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:51 ; elapsed = 00:00:56 . Memory (MB): peak = 1751.156 ; gain = 1256.934
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++------------+------------+---------------+----------------+
+|Module Name | RTL Object | Depth x Width | Implemented As | 
++------------+------------+---------------+----------------+
+|cache_tb    | test_data  | 4096x33       | LUT            | 
+|cache_tb    | test_addr  | 4096x10       | LUT            | 
+|cache_tb    | p_0_out    | 4096x33       | LUT            | 
+|cache_tb    | p_0_out    | 4096x10       | LUT            | 
++------------+------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:51 ; elapsed = 00:00:56 . Memory (MB): peak = 1751.156 ; gain = 1256.934
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:51 ; elapsed = 00:00:56 . Memory (MB): peak = 1751.156 ; gain = 1256.934
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:54 ; elapsed = 00:00:58 . Memory (MB): peak = 1751.156 ; gain = 1256.934
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:54 ; elapsed = 00:00:58 . Memory (MB): peak = 1751.156 ; gain = 1256.934
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:54 ; elapsed = 00:00:58 . Memory (MB): peak = 1751.156 ; gain = 1256.934
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:54 ; elapsed = 00:00:58 . Memory (MB): peak = 1751.156 ; gain = 1256.934
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:54 ; elapsed = 00:00:58 . Memory (MB): peak = 1751.156 ; gain = 1256.934
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:54 ; elapsed = 00:00:58 . Memory (MB): peak = 1751.156 ; gain = 1256.934
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++-+-----+------+
+| |Cell |Count |
++-+-----+------+
++-+-----+------+
+
+Report Instance Areas: 
++------+---------+-------+------+
+|      |Instance |Module |Cells |
++------+---------+-------+------+
+|1     |top      |       |     0|
++------+---------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:54 ; elapsed = 00:00:58 . Memory (MB): peak = 1751.156 ; gain = 1256.934
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1080 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:54 ; elapsed = 00:00:58 . Memory (MB): peak = 1751.156 ; gain = 1256.934
+Synthesis Optimization Complete : Time (s): cpu = 00:00:54 ; elapsed = 00:00:58 . Memory (MB): peak = 1751.156 ; gain = 1256.934
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1751.156 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1751.156 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 56fff1db
+INFO: [Common 17-83] Releasing license: Synthesis
+24 Infos, 156 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:55 ; elapsed = 00:01:00 . Memory (MB): peak = 1751.156 ; gain = 1281.766
+INFO: [Common 17-1381] The checkpoint 'D:/Desk/cod/lab7/cache/cache.runs/synth_1/cache_tb.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file cache_tb_utilization_synth.rpt -pb cache_tb_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed May 14 20:45:12 2025...

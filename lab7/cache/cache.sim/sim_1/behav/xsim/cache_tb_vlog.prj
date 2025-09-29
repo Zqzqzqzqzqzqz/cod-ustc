@@ -1,0 +1,13 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../cache.srcs/sources_1/new/NWayCache.v" \
+"../../../../../src/bram.v" \
+"../../../../../src/mem.v" \
+"../../../../../src/mem_bram.v" \
+"../../../../../src/cache_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

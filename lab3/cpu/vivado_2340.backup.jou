@@ -1,0 +1,26 @@
+#-----------------------------------------------------------
+# Vivado v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Wed Apr  9 18:38:36 2025
+# Process ID: 2340
+# Current directory: D:/Desk/cod/lab3/cpu
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent28504 D:\Desk\cod\lab3\cpu\cpu.xpr
+# Log file: D:/Desk/cod/lab3/cpu/vivado.log
+# Journal file: D:/Desk/cod/lab3/cpu\vivado.jou
+# Running On: MateBook, OS: Windows, CPU Frequency: 2419 MHz, CPU Physical cores: 24, Host memory: 25568 MB
+#-----------------------------------------------------------
+start_gui
+open_project D:/Desk/cod/lab3/cpu/cpu.xpr
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 32
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 32
+wait_on_run impl_1
+open_run impl_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 32
+wait_on_run impl_1

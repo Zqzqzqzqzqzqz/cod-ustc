@@ -1,0 +1,14 @@
+0.7
+2020.2
+May  7 2023
+15:24:31
+D:/Desk/cod/lab7/cache/cache.sim/sim_1/behav/xsim/glbl.v,1683266558,verilog,,,,glbl,,,,,,,,
+D:/Desk/cod/lab7/cache/cache.srcs/sources_1/new/NWayCache.v,1748531042,verilog,,D:/Desk/cod/lab7/src/bram.v,,NWayCache,,,,,,,,
+D:/Desk/cod/lab7/cache/cache.srcs/sources_1/new/TwoWayCacheLRU.v,1747842754,verilog,,D:/Desk/cod/lab7/src/bram.v,,TwoWayCacheLRU,,,,,,,,
+D:/Desk/cod/lab7/cache/cache.srcs/sources_1/new/TwoWayCacheRandom.v,1748417493,verilog,,D:/Desk/cod/lab7/src/bram.v,,TwoWayCacheRandom,,,,,,,,
+D:/Desk/cod/lab7/cache/cache.srcs/sources_1/new/TwoWayCache_FIFO.v,1747842811,verilog,,D:/Desk/cod/lab7/src/bram.v,,TwoWayCacheFIFO,,,,,,,,
+D:/Desk/cod/lab7/src/bram.v,1709293555,verilog,,D:/Desk/cod/lab7/src/mem.v,,bram,,,,,,,,
+D:/Desk/cod/lab7/src/cache_tb.v,1748529846,verilog,,,,cache_tb,,,,,,,,
+D:/Desk/cod/lab7/src/mem.v,1713366437,verilog,,D:/Desk/cod/lab7/src/mem_bram.v,,mem,,,,,,,,
+D:/Desk/cod/lab7/src/mem_bram.v,1713366437,verilog,,D:/Desk/cod/lab7/src/cache_tb.v,,mem_bram,,,,,,,,
+D:/Desk/cod/lab7/src/simple_cache.v,1715003526,verilog,,D:/Desk/cod/lab7/src/cache_tb.v,,cache,,,,,,,,

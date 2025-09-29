@@ -1,0 +1,87 @@
+#-----------------------------------------------------------
+# Vivado v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Mon Apr 14 23:40:41 2025
+# Process ID: 41132
+# Current directory: D:/Desk/cod/lab4v3/cpu
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent34580 D:\Desk\cod\lab4v3\cpu\cpu.xpr
+# Log file: D:/Desk/cod/lab4v3/cpu/vivado.log
+# Journal file: D:/Desk/cod/lab4v3/cpu\vivado.jou
+# Running On: MateBook, OS: Windows, CPU Frequency: 2419 MHz, CPU Physical cores: 24, Host memory: 25568 MB
+#-----------------------------------------------------------
+start_gui
+open_project D:/Desk/cod/lab4v3/cpu/cpu.xpr
+update_compile_order -fileset sources_1
+reset_run impl_1 -prev_step 
+launch_runs impl_1 -to_step write_bitstream -jobs 32
+wait_on_run impl_1
+reset_run impl_1
+add_files {D:/Desk/cod/lab4v3/PDU/vsrc/PDU/CPU/CPU_ctrl.v D:/Desk/cod/lab4v3/PDU/PDU-Control/abort.h D:/Desk/cod/lab4v3/PDU/PDU-Control/cmd.h D:/Desk/cod/lab4v3/PDU/vsrc/PDU/BUS/PDU_BUS.v D:/Desk/cod/lab4v3/PDU/PDU-Control/uart_io.h D:/Desk/cod/lab4v3/PDU/vsrc/PDU/Kernel/PDU_kernel.v D:/Desk/cod/lab4v3/PDU/PDU-Control/char.h D:/Desk/cod/lab4v3/PDU/vsrc/PDU/UART/PDU_UART.v D:/Desk/cod/lab4v3/PDU/vsrc/PDU/UART/UART_basic/POSEDGE_GEN.v D:/Desk/cod/lab4v3/PDU/vsrc/include/global_config.vh D:/Desk/cod/lab4v3/PDU/vsrc/PDU/CPU/memory/MEM_ARBITER.v D:/Desk/cod/lab4v3/PDU/vsrc/PDU/MEM/PDU_DMEM.v D:/Desk/cod/lab4v3/PDU/vsrc/PDU/UART/UART_basic/UART_TX.v D:/Desk/cod/lab4v3/PDU/vsrc/PDU/UART/UART_basic/UART_RX.v D:/Desk/cod/lab4v3/PDU/vsrc/PDU/CPU/memory/DMEM.v D:/Desk/cod/lab4v3/PDU/PDU-Control/memory.h D:/Desk/cod/lab4v3/PDU/vsrc/PDU/UART/UART_basic/QUEUE.v D:/Desk/cod/lab4v3/PDU/PDU-Control/macros.h D:/Desk/cod/lab4v3/PDU/vsrc/PDU/CPU/memory/IMEM.v D:/Desk/cod/lab4v3/PDU/PDU-Control/mmap.h D:/Desk/cod/lab4v3/PDU/vsrc/TOP.v D:/Desk/cod/lab4v3/PDU/vsrc/PDU/MEM/PDU_IMEM.v}
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/CPU_ctrl.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/CPU_ctrl.v
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/CPU_ctrl.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/memory/DMEM.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/memory/DMEM.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/memory/IMEM.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/memory/IMEM.v
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/memory/DMEM.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/memory/MEM_ARBITER.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/memory/MEM_ARBITER.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/BUS/PDU_BUS.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/BUS/PDU_BUS.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/uart_io.h] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/uart_io.h
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/mmap.h] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/mmap.h
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/memory.h] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/memory.h
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/macros.h] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/macros.h
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/include/global_config.vh] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/include/global_config.vh
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/cmd.h] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/cmd.h
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/char.h] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/char.h
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/MEM/PDU_DMEM.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/MEM/PDU_DMEM.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/MEM/PDU_IMEM.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/MEM/PDU_IMEM.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/PDU_UART.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/PDU_UART.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/UART_basic/POSEDGE_GEN.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/UART_basic/POSEDGE_GEN.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/TOP.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/TOP.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/UART_basic/UART_RX.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/UART_basic/UART_RX.v
+import_files
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/UART_basic/UART_TX.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/UART_basic/UART_TX.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/Kernel/PDU_kernel.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/Kernel/PDU_kernel.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/UART_basic/QUEUE.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/UART_basic/QUEUE.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/abort.h] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/abort.h
+launch_runs impl_1 -to_step write_bitstream -jobs 32
+wait_on_run impl_1
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/impl/XC7A100t-CSG324-1_FPGAOL.xdc] -no_script -reset -force -quiet
+remove_files  -fileset constrs_1 D:/Desk/cod/lab4v3/PDU_v3-main/impl/XC7A100t-CSG324-1_FPGAOL.xdc
+add_files -fileset constrs_1 -norecurse D:/Desk/cod/lab4v3/PDU/impl/XC7A100t-CSG324-1_FPGAOL.xdc
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 32
+wait_on_run impl_1
+reset_run impl_1 -prev_step 
+launch_runs impl_1 -to_step write_bitstream -jobs 32
+wait_on_run impl_1
+reset_run impl_1 -prev_step 
+launch_runs impl_1 -to_step write_bitstream -jobs 32
+wait_on_run impl_1
+open_run synth_1 -name synth_1
+reset_run impl_1 -prev_step 
+launch_runs impl_1 -to_step write_bitstream -jobs 32
+wait_on_run impl_1

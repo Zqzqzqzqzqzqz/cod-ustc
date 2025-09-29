@@ -1,0 +1,196 @@
+#-----------------------------------------------------------
+# Vivado v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Mon Apr 14 23:40:41 2025
+# Process ID: 41132
+# Current directory: D:/Desk/cod/lab4v3/cpu
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent34580 D:\Desk\cod\lab4v3\cpu\cpu.xpr
+# Log file: D:/Desk/cod/lab4v3/cpu/vivado.log
+# Journal file: D:/Desk/cod/lab4v3/cpu\vivado.jou
+# Running On: MateBook, OS: Windows, CPU Frequency: 2419 MHz, CPU Physical cores: 24, Host memory: 25568 MB
+#-----------------------------------------------------------
+start_gui
+open_project D:/Desk/cod/lab4v3/cpu/cpu.xpr
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kc705:part0:1.6 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kc705/1.6/board.xml as part xc7k325tffg900-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.6 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu105/1.6/board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.7 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu105/1.7/board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu1500:part0:1.2 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu1500/1.2/board.xml as part xcku115-flvb2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vc707:part0:1.4 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vc707/1.4/board.xml as part xc7vx485tffg1761-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vc709:part0:1.8 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vc709/1.8/board.xml as part xc7vx690tffg1761-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:2.2 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/2.2/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.0/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.1 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.1/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.2 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.2/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190_newl/production/1.0/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.1 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190_newl/production/1.1/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.6 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu108/1.6/board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.7 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu108/1.7/board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu110:part0:1.4 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu110/1.4/board.xml as part xcvu190-flgc2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.0/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.3 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.3/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.4 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.4/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu129:part0:1.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu129/production/1.0/board.xml as part xcvu29p-fsga2577-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu1525:part0:1.3 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu1525/1.3/board.xml as part xcvu9p-fsgd2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.0/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.1 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.1/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.0/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.1 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.1/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vermeo_t1_mpsoc:part0:1.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vermeo_t1_mpsoc/1.0/board.xml as part xczu19eg-ffvd1760-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vermeo_t1_rfsoc:part0:1.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vermeo_t1_rfsoc/1.0/board.xml as part xczu21dr-ffvd1156-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/production/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.1 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.1/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:2.2 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/2.2/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/3.0/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.1 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/3.1/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.2 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/3.2/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_newl:part0:1.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180_newl/production/1.0/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_newl:part0:1.1 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180_newl/production/1.1/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/production/1.0/board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.1 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/production/1.1/board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.2 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.2/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.3 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.3/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es_revb:part0:1.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120_revb/es/1.0/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es_revb:part0:1.1 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120_revb/es/1.1/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180:part0:1.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/production/1.0/board.xml as part xcvp1802-lsvc4072-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180:part0:1.1 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/production/1.1/board.xml as part xcvp1802-lsvc4072-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180_es:part0:1.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/es/1.0/board.xml as part xcvp1802-lsvc4072-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180_es:part0:1.1 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/es/1.1/board.xml as part xcvp1802-lsvc4072-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zc706:part0:1.4 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zc706/1.4/board.xml as part xc7z045ffg900-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu102:part0:3.3 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu102/3.3/board.xml as part xczu9eg-ffvb1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu102:part0:3.4 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu102/3.4/board.xml as part xczu9eg-ffvb1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.2 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu111/1.2/board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.3 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu111/1.3/board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.4 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu111/1.4/board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu1275:part0:1.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu1275/1.0/board.xml as part xczu29dr-ffvf1760-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu1285:part0:1.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu1285/1.0/board.xml as part xczu39dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208:part0:2.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208/production/2.0/board.xml as part xczu48dr-fsvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216:part0:2.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216/production/2.0/board.xml as part xczu49dr-ffvf1760-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:2.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/2.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at Z:/Vivado1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'Z:/Vivado1/Vivado/2023.1/data/ip'.
+open_project: Time (s): cpu = 00:00:52 ; elapsed = 00:00:32 . Memory (MB): peak = 1555.801 ; gain = 345.648
+update_compile_order -fileset sources_1
+reset_run impl_1 -prev_step 
+launch_runs impl_1 -to_step write_bitstream -jobs 32
+[Mon Apr 14 23:43:56 2025] Launched impl_1...
+Run output will be captured here: D:/Desk/cod/lab4v3/cpu/cpu.runs/impl_1/runme.log
+reset_run impl_1
+add_files {D:/Desk/cod/lab4v3/PDU/vsrc/PDU/CPU/CPU_ctrl.v D:/Desk/cod/lab4v3/PDU/PDU-Control/abort.h D:/Desk/cod/lab4v3/PDU/PDU-Control/cmd.h D:/Desk/cod/lab4v3/PDU/vsrc/PDU/BUS/PDU_BUS.v D:/Desk/cod/lab4v3/PDU/PDU-Control/uart_io.h D:/Desk/cod/lab4v3/PDU/vsrc/PDU/Kernel/PDU_kernel.v D:/Desk/cod/lab4v3/PDU/PDU-Control/char.h D:/Desk/cod/lab4v3/PDU/vsrc/PDU/UART/PDU_UART.v D:/Desk/cod/lab4v3/PDU/vsrc/PDU/UART/UART_basic/POSEDGE_GEN.v D:/Desk/cod/lab4v3/PDU/vsrc/include/global_config.vh D:/Desk/cod/lab4v3/PDU/vsrc/PDU/CPU/memory/MEM_ARBITER.v D:/Desk/cod/lab4v3/PDU/vsrc/PDU/MEM/PDU_DMEM.v D:/Desk/cod/lab4v3/PDU/vsrc/PDU/UART/UART_basic/UART_TX.v D:/Desk/cod/lab4v3/PDU/vsrc/PDU/UART/UART_basic/UART_RX.v D:/Desk/cod/lab4v3/PDU/vsrc/PDU/CPU/memory/DMEM.v D:/Desk/cod/lab4v3/PDU/PDU-Control/memory.h D:/Desk/cod/lab4v3/PDU/vsrc/PDU/UART/UART_basic/QUEUE.v D:/Desk/cod/lab4v3/PDU/PDU-Control/macros.h D:/Desk/cod/lab4v3/PDU/vsrc/PDU/CPU/memory/IMEM.v D:/Desk/cod/lab4v3/PDU/PDU-Control/mmap.h D:/Desk/cod/lab4v3/PDU/vsrc/TOP.v D:/Desk/cod/lab4v3/PDU/vsrc/PDU/MEM/PDU_IMEM.v}
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/CPU_ctrl.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/CPU_ctrl.v
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/CPU_ctrl.v
+WARNING: [Vivado 12-818] No files matched 'D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/CPU_ctrl.v'
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/memory/DMEM.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/memory/DMEM.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/memory/IMEM.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/memory/IMEM.v
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/memory/DMEM.v
+WARNING: [Vivado 12-818] No files matched 'D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/memory/DMEM.v'
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/memory/MEM_ARBITER.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/CPU/memory/MEM_ARBITER.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/BUS/PDU_BUS.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/BUS/PDU_BUS.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/uart_io.h] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/uart_io.h
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/mmap.h] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/mmap.h
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/memory.h] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/memory.h
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/macros.h] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/macros.h
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/include/global_config.vh] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/include/global_config.vh
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/cmd.h] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/cmd.h
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/char.h] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/char.h
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/MEM/PDU_DMEM.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/MEM/PDU_DMEM.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/MEM/PDU_IMEM.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/MEM/PDU_IMEM.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/PDU_UART.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/PDU_UART.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/UART_basic/POSEDGE_GEN.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/UART_basic/POSEDGE_GEN.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/TOP.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/TOP.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/UART_basic/UART_RX.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/UART_basic/UART_RX.v
+import_files
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'DATA_MEM'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'DATA_MEM'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'INST_MEM'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'INST_MEM'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'constrs_1'
+WARNING: [filemgmt 20-342] File / dir doesn't exist, skipping: D:/Desk/cod/lab4v3/PDU_v3-main/impl/XC7A100t-CSG324-1_FPGAOL.xdc
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'sources_1'
+WARNING: [filemgmt 20-342] File / dir doesn't exist, skipping: D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/Kernel/PDU_kernel.v
+WARNING: [filemgmt 20-342] File / dir doesn't exist, skipping: D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/UART_basic/QUEUE.v
+WARNING: [filemgmt 20-342] File / dir doesn't exist, skipping: D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/UART_basic/UART_TX.v
+WARNING: [filemgmt 20-342] File / dir doesn't exist, skipping: D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/abort.h
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'utils_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'utils_1'
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/UART_basic/UART_TX.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/UART_basic/UART_TX.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/Kernel/PDU_kernel.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/Kernel/PDU_kernel.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/UART_basic/QUEUE.v] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/vsrc/PDU/UART/UART_basic/QUEUE.v
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/abort.h] -no_script -reset -force -quiet
+remove_files  D:/Desk/cod/lab4v3/PDU_v3-main/PDU-Control/abort.h
+launch_runs impl_1 -to_step write_bitstream -jobs 32
+[Mon Apr 14 23:46:47 2025] Launched impl_1...
+Run output will be captured here: D:/Desk/cod/lab4v3/cpu/cpu.runs/impl_1/runme.log
+export_ip_user_files -of_objects  [get_files D:/Desk/cod/lab4v3/PDU_v3-main/impl/XC7A100t-CSG324-1_FPGAOL.xdc] -no_script -reset -force -quiet
+remove_files  -fileset constrs_1 D:/Desk/cod/lab4v3/PDU_v3-main/impl/XC7A100t-CSG324-1_FPGAOL.xdc
+add_files -fileset constrs_1 -norecurse D:/Desk/cod/lab4v3/PDU/impl/XC7A100t-CSG324-1_FPGAOL.xdc
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file D:/Desk/cod/lab4v3/cpu/cpu.srcs/utils_1/imports/synth_1/TOP.dcp with file D:/Desk/cod/lab4v3/cpu/cpu.runs/synth_1/TOP.dcp
+launch_runs impl_1 -to_step write_bitstream -jobs 32
+[Mon Apr 14 23:48:11 2025] Launched synth_1...
+Run output will be captured here: D:/Desk/cod/lab4v3/cpu/cpu.runs/synth_1/runme.log
+[Mon Apr 14 23:48:11 2025] Launched impl_1...
+Run output will be captured here: D:/Desk/cod/lab4v3/cpu/cpu.runs/impl_1/runme.log
+reset_run impl_1 -prev_step 
+launch_runs impl_1 -to_step write_bitstream -jobs 32
+[Mon Apr 14 23:53:14 2025] Launched impl_1...
+Run output will be captured here: D:/Desk/cod/lab4v3/cpu/cpu.runs/impl_1/runme.log
+reset_run impl_1 -prev_step 
+launch_runs impl_1 -to_step write_bitstream -jobs 32
+[Mon Apr 14 23:56:16 2025] Launched impl_1...
+Run output will be captured here: D:/Desk/cod/lab4v3/cpu/cpu.runs/impl_1/runme.log
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a35tfgg484-1
+INFO: [Device 21-403] Loading part xc7a35tfgg484-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1993.715 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2023.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [D:/Desk/cod/lab4v3/PDU/impl/XC7A100t-CSG324-1_FPGAOL.xdc]
+CRITICAL WARNING: [Common 17-69] Command failed: 'C4' is not a valid site or package pin name. [D:/Desk/cod/lab4v3/PDU/impl/XC7A100t-CSG324-1_FPGAOL.xdc:50]
+CRITICAL WARNING: [Common 17-69] Command failed: 'D4' is not a valid site or package pin name. [D:/Desk/cod/lab4v3/PDU/impl/XC7A100t-CSG324-1_FPGAOL.xdc:51]
+Finished Parsing XDC File [D:/Desk/cod/lab4v3/PDU/impl/XC7A100t-CSG324-1_FPGAOL.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2108.484 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+open_run: Time (s): cpu = 00:00:11 ; elapsed = 00:00:10 . Memory (MB): peak = 2278.984 ; gain = 412.203
+reset_run impl_1 -prev_step 
+launch_runs impl_1 -to_step write_bitstream -jobs 32
+[Tue Apr 15 00:05:15 2025] Launched impl_1...
+Run output will be captured here: D:/Desk/cod/lab4v3/cpu/cpu.runs/impl_1/runme.log
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Apr 15 00:08:25 2025...

@@ -1,0 +1,606 @@
+#-----------------------------------------------------------
+# Vivado v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Tue Apr 15 00:44:03 2025
+# Process ID: 47836
+# Current directory: D:/Desk/cod/lab4v3/cpu/cpu.runs/synth_1
+# Command line: vivado.exe -log TOP.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source TOP.tcl
+# Log file: D:/Desk/cod/lab4v3/cpu/cpu.runs/synth_1/TOP.vds
+# Journal file: D:/Desk/cod/lab4v3/cpu/cpu.runs/synth_1\vivado.jou
+# Running On: MateBook, OS: Windows, CPU Frequency: 2419 MHz, CPU Physical cores: 24, Host memory: 25568 MB
+#-----------------------------------------------------------
+source TOP.tcl -notrace
+create_project: Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 466.688 ; gain = 159.688
+Command: read_checkpoint -auto_incremental -incremental D:/Desk/cod/lab4v3/cpu/cpu.srcs/utils_1/imports/synth_1/TOP.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from D:/Desk/cod/lab4v3/cpu/cpu.srcs/utils_1/imports/synth_1/TOP.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top TOP -part xc7a35tfgg484-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tfgg484-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 46804
+WARNING: [Synth 8-10940] macro 'ADD' is redefined [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/branch.v:40]
+WARNING: [Synth 8-10940] macro 'SUB' is redefined [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/branch.v:41]
+WARNING: [Synth 8-10940] macro 'BR_JAL' is redefined [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/branch.v:60]
+WARNING: [Synth 8-10940] macro 'ADD' is redefined [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/decoder.v:40]
+WARNING: [Synth 8-10940] macro 'SUB' is redefined [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/decoder.v:41]
+WARNING: [Synth 8-10940] macro 'BR_JAL' is redefined [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/decoder.v:60]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1283.609 ; gain = 411.648
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'TOP' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/TOP.v:56]
+INFO: [Synth 8-6157] synthesizing module 'PDU_kernel' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/Kernel/PDU_kernel.v:35]
+INFO: [Synth 8-6157] synthesizing module 'Pkernel_MUX2' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/Kernel/PDU_kernel.v:476]
+INFO: [Synth 8-6155] done synthesizing module 'Pkernel_MUX2' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/Kernel/PDU_kernel.v:476]
+INFO: [Synth 8-6157] synthesizing module 'PKernel_PC' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/Kernel/PDU_kernel.v:200]
+INFO: [Synth 8-6155] done synthesizing module 'PKernel_PC' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/Kernel/PDU_kernel.v:200]
+INFO: [Synth 8-6157] synthesizing module 'PKernel_Decoder' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/Kernel/PDU_kernel.v:221]
+INFO: [Synth 8-226] default block is never used [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/Kernel/PDU_kernel.v:274]
+INFO: [Synth 8-6155] done synthesizing module 'PKernel_Decoder' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/Kernel/PDU_kernel.v:221]
+INFO: [Synth 8-6157] synthesizing module 'Pkernel_RegFile' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/Kernel/PDU_kernel.v:407]
+INFO: [Synth 8-6155] done synthesizing module 'Pkernel_RegFile' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/Kernel/PDU_kernel.v:407]
+INFO: [Synth 8-6157] synthesizing module 'Pkernel_ALU' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/Kernel/PDU_kernel.v:370]
+INFO: [Synth 8-6155] done synthesizing module 'Pkernel_ALU' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/Kernel/PDU_kernel.v:370]
+INFO: [Synth 8-6157] synthesizing module 'Pkernel_Branch' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/Kernel/PDU_kernel.v:439]
+INFO: [Synth 8-6155] done synthesizing module 'Pkernel_Branch' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/Kernel/PDU_kernel.v:439]
+INFO: [Synth 8-6157] synthesizing module 'Pkernel_MUX4' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/Kernel/PDU_kernel.v:487]
+INFO: [Synth 8-6155] done synthesizing module 'Pkernel_MUX4' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/Kernel/PDU_kernel.v:487]
+INFO: [Synth 8-6155] done synthesizing module 'PDU_kernel' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/Kernel/PDU_kernel.v:35]
+INFO: [Synth 8-6157] synthesizing module 'PDU_BUS' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/BUS/PDU_BUS.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'PDU_BUS' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/BUS/PDU_BUS.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PDU_IMEM' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/MEM/PDU_IMEM.v:3]
+	Parameter DEPTH bound to: 12 - type: integer 
+INFO: [Synth 8-3876] $readmem data file 'D:/Desk/cod/lab4v3/PDU/vsrc/inits/pdu_inits/riscv/pdu_imem.ini' is read successfully [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/MEM/PDU_IMEM.v:15]
+INFO: [Synth 8-6155] done synthesizing module 'PDU_IMEM' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/MEM/PDU_IMEM.v:3]
+INFO: [Synth 8-6157] synthesizing module 'PDU_DMEM' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/MEM/PDU_DMEM.v:3]
+	Parameter DEPTH bound to: 12 - type: integer 
+INFO: [Synth 8-3876] $readmem data file 'D:/Desk/cod/lab4v3/PDU/vsrc/inits/pdu_inits/riscv/pdu_dmem.ini' is read successfully [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/MEM/PDU_DMEM.v:17]
+INFO: [Synth 8-6155] done synthesizing module 'PDU_DMEM' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/MEM/PDU_DMEM.v:3]
+INFO: [Synth 8-6157] synthesizing module 'PDU_UART' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/UART/PDU_UART.v:12]
+INFO: [Synth 8-6157] synthesizing module 'POSEDGE_GEN' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/UART/UART_basic/POSEDGE_GEN.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'POSEDGE_GEN' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/UART/UART_basic/POSEDGE_GEN.v:1]
+INFO: [Synth 8-6157] synthesizing module 'UART_RX' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/UART/UART_basic/UART_RX.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'UART_RX' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/UART/UART_basic/UART_RX.v:10]
+INFO: [Synth 8-6157] synthesizing module 'QUEUE' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/UART/UART_basic/QUEUE.v:1]
+	Parameter DEPTH bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'QUEUE' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/UART/UART_basic/QUEUE.v:1]
+INFO: [Synth 8-6157] synthesizing module 'UART_TX' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/UART/UART_basic/UART_TX.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'UART_TX' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/UART/UART_basic/UART_TX.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'PDU_UART' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/UART/PDU_UART.v:12]
+INFO: [Synth 8-6157] synthesizing module 'CPU_ctrl' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/CPU/CPU_ctrl.v:39]
+INFO: [Synth 8-6155] done synthesizing module 'CPU_ctrl' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/CPU/CPU_ctrl.v:39]
+INFO: [Synth 8-6157] synthesizing module 'CPU' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/CPU.v:76]
+INFO: [Synth 8-6157] synthesizing module 'PC_ADD4' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/PC_ADD4.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'PC_ADD4' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/PC_ADD4.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PC_AND' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/PC_and.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'PC_AND' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/PC_and.v:22]
+INFO: [Synth 8-6157] synthesizing module 'MUX41' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/MUX4of1.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'MUX41' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/MUX4of1.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PC' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/pc.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'PC' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/pc.v:73]
+INFO: [Synth 8-6157] synthesizing module 'DECODER' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/decoder.v:76]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/decoder.v:116]
+INFO: [Synth 8-6155] done synthesizing module 'DECODER' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/decoder.v:76]
+INFO: [Synth 8-6157] synthesizing module 'REG_FILE' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/reg_file.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'REG_FILE' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/reg_file.v:23]
+INFO: [Synth 8-6157] synthesizing module 'BRANCH' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/branch.v:74]
+INFO: [Synth 8-6155] done synthesizing module 'BRANCH' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/branch.v:74]
+INFO: [Synth 8-6157] synthesizing module 'MUX21' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/MUX21.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'MUX21' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/MUX21.v:23]
+INFO: [Synth 8-6157] synthesizing module 'ALU' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/ALU.v:74]
+INFO: [Synth 8-6155] done synthesizing module 'ALU' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/ALU.v:74]
+INFO: [Synth 8-6157] synthesizing module 'SL_UNIT' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/SL_unit.v:79]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/SL_unit.v:101]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/SL_unit.v:114]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/SL_unit.v:127]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/SL_unit.v:139]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/SL_unit.v:155]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/SL_unit.v:168]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/SL_unit.v:98]
+INFO: [Synth 8-6155] done synthesizing module 'SL_UNIT' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/SL_unit.v:79]
+INFO: [Synth 8-6155] done synthesizing module 'CPU' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/new/CPU.v:76]
+INFO: [Synth 8-6157] synthesizing module 'MEM_ARBITER' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/CPU/memory/MEM_ARBITER.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'MEM_ARBITER' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/CPU/memory/MEM_ARBITER.v:1]
+INFO: [Synth 8-6157] synthesizing module 'IMEM' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/CPU/memory/IMEM.v:3]
+	Parameter DEPTH bound to: 10 - type: integer 
+CRITICAL WARNING: [Synth 8-4445] could not open $readmem data file 'D:/Desk/cod/lab4v3/PDU/vsrc/inits/cpu_inits/instr.ini'; please make sure the file is added to project and has read permission, ignoring [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/CPU/memory/IMEM.v:17]
+INFO: [Synth 8-6155] done synthesizing module 'IMEM' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/CPU/memory/IMEM.v:3]
+INFO: [Synth 8-6157] synthesizing module 'DMEM' [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/CPU/memory/DMEM.v:3]
+	Parameter DEPTH bound to: 10 - type: integer 
+CRITICAL WARNING: [Synth 8-4445] could not open $readmem data file 'D:/Desk/cod/lab4v3/PDU/vsrc/inits/cpu_inits/data.ini'; please make sure the file is added to project and has read permission, ignoring [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/CPU/memory/DMEM.v:17]
+INFO: [Synth 8-6155] done synthesizing module 'DMEM' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/CPU/memory/DMEM.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'TOP' (0#1) [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/TOP.v:56]
+WARNING: [Synth 8-6014] Unused sequential element counter_reg was removed.  [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/UART/UART_basic/UART_RX.v:38]
+WARNING: [Synth 8-6014] Unused sequential element bits_counter_reg was removed.  [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/UART/UART_basic/UART_RX.v:39]
+WARNING: [Synth 8-6014] Unused sequential element counter_reg was removed.  [D:/Desk/cod/lab4v3/cpu/cpu.srcs/sources_1/imports/lab4v3/PDU/vsrc/PDU/UART/UART_basic/UART_TX.v:35]
+WARNING: [Synth 8-7129] Port interface_addr[31] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[30] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[29] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[28] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[27] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[26] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[25] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[24] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[23] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[22] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[21] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[20] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[19] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[18] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[17] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[16] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[15] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[14] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[13] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[12] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[11] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[10] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[9] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[8] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[31] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[30] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[29] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[28] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[27] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[26] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[25] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[24] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[23] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[22] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[21] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[20] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[19] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[18] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[17] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[16] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[15] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[14] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[13] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[12] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[11] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[10] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[9] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[8] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[7] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[6] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[5] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[4] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[3] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[2] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[1] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_commit_instr[0] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port inst[1] in module PKernel_Decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port inst[0] in module PKernel_Decoder is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1391.852 ; gain = 519.891
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1391.852 ; gain = 519.891
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1391.852 ; gain = 519.891
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.026 . Memory (MB): peak = 1391.852 ; gain = 0.000
+WARNING: [Synth 37-20] Could not find a clock associated with pin WE1 for RAM cell RTL_RAM2. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin RA2 for RAM cell RTL_RAM2. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin RA3 for RAM cell RTL_RAM2. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin RA4 for RAM cell RTL_RAM2. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin RO2 for RAM cell RTL_RAM2. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin RO3 for RAM cell RTL_RAM2. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin RO4 for RAM cell RTL_RAM2. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin WA1 for RAM cell RTL_RAM2. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin WD1 for RAM cell RTL_RAM2. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin RA1 for RAM cell RTL_RAM3. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin RO1 for RAM cell RTL_RAM3. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin WA1 for RAM cell RTL_RAM3. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin WD1 for RAM cell RTL_RAM3. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin WE1 for RAM cell RTL_RAM3. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin RA1 for RAM cell RTL_RAM0. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin RO1 for RAM cell RTL_RAM0. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin WA2 for RAM cell RTL_RAM0. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin WD2 for RAM cell RTL_RAM0. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin WE2 for RAM cell RTL_RAM0. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin WE1 for RAM cell RTL_RAM. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin RA2 for RAM cell RTL_RAM. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin RA3 for RAM cell RTL_RAM. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin RO2 for RAM cell RTL_RAM. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin RO3 for RAM cell RTL_RAM. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin WA1 for RAM cell RTL_RAM. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin WD1 for RAM cell RTL_RAM. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin WE1 for RAM cell RTL_RAM1. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin RA2 for RAM cell RTL_RAM1. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin RO2 for RAM cell RTL_RAM1. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin WA1 for RAM cell RTL_RAM1. Constraints related to this pin or cell won't work with elaborated design.
+WARNING: [Synth 37-20] Could not find a clock associated with pin WD1 for RAM cell RTL_RAM1. Constraints related to this pin or cell won't work with elaborated design.
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/Desk/cod/lab4v3/PDU/impl/XC7A100t-CSG324-1_FPGAOL.xdc]
+WARNING: [Vivado 12-507] No nets matched 'sys_clk_IBUF[0]'. [D:/Desk/cod/lab4v3/PDU/impl/XC7A100t-CSG324-1_FPGAOL.xdc:5]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/Desk/cod/lab4v3/PDU/impl/XC7A100t-CSG324-1_FPGAOL.xdc:5]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+Finished Parsing XDC File [D:/Desk/cod/lab4v3/PDU/impl/XC7A100t-CSG324-1_FPGAOL.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/Desk/cod/lab4v3/PDU/impl/XC7A100t-CSG324-1_FPGAOL.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/TOP_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/TOP_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1449.055 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1449.055 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 1449.055 ; gain = 577.094
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tfgg484-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 1449.055 ; gain = 577.094
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 1449.055 ; gain = 577.094
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'cur_state_reg' in module 'PDU_kernel'
+INFO: [Synth 8-802] inferred FSM for state register 'status_cur_reg' in module 'UART_RX'
+INFO: [Synth 8-802] inferred FSM for state register 'status_cur_reg' in module 'UART_TX'
+INFO: [Synth 8-802] inferred FSM for state register 'state_current_reg' in module 'CPU_ctrl'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                             1000 |                               00
+                 iSTATE0 |                             0010 |                               01
+                 iSTATE1 |                             0100 |                               10
+                 iSTATE2 |                             0001 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'cur_state_reg' using encoding 'one-hot' in module 'PDU_kernel'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                              001 |                              111
+                 iSTATE0 |                              010 |                              000
+                 iSTATE1 |                              100 |                              001
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'status_cur_reg' using encoding 'one-hot' in module 'UART_RX'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                              001 |                              111
+                 iSTATE0 |                              010 |                              000
+                 iSTATE1 |                              100 |                              001
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'status_cur_reg' using encoding 'one-hot' in module 'UART_TX'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+              STATE_IDLE |                               00 |                               00
+          STATE_CORE_RUN |                               01 |                               10
+         STATE_CORE_STEP |                               10 |                               01
+          STATE_WAIT_ACK |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_current_reg' using encoding 'sequential' in module 'CPU_ctrl'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1449.055 ; gain = 577.094
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 5     
+	   3 Input   32 Bit       Adders := 2     
+	   2 Input   11 Bit       Adders := 2     
+	   2 Input   10 Bit       Adders := 6     
++---XORs : 
+	   2 Input     32 Bit         XORs := 2     
++---Registers : 
+	               32 Bit    Registers := 25    
+	               31 Bit    Registers := 1     
+	               10 Bit    Registers := 4     
+	                8 Bit    Registers := 2     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                3 Bit    Registers := 3     
+	                1 Bit    Registers := 18    
++---RAMs : 
+	             128K Bit	(4096 X 32 bit)          RAMs := 1     
+	               8K Bit	(1024 X 8 bit)          RAMs := 2     
+	             1024 Bit	(32 X 32 bit)          RAMs := 2     
++---ROMs : 
+	                    ROMs := 1     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 25    
+	  18 Input   32 Bit        Muxes := 1     
+	   6 Input   32 Bit        Muxes := 2     
+	   4 Input   32 Bit        Muxes := 4     
+	   4 Input   16 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 5     
+	   4 Input    8 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 1     
+	  10 Input    5 Bit        Muxes := 1     
+	   9 Input    4 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 1     
+	   4 Input    4 Bit        Muxes := 1     
+	  10 Input    4 Bit        Muxes := 2     
+	   8 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 3     
+	   5 Input    3 Bit        Muxes := 1     
+	  10 Input    3 Bit        Muxes := 1     
+	   9 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 3     
+	  26 Input    2 Bit        Muxes := 1     
+	  10 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 39    
+	   3 Input    1 Bit        Muxes := 3     
+	   8 Input    1 Bit        Muxes := 8     
+	  11 Input    1 Bit        Muxes := 1     
+	   4 Input    1 Bit        Muxes := 6     
+	  10 Input    1 Bit        Muxes := 4     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port addr[31] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[30] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[29] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[28] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[27] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[26] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[25] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[24] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[23] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[22] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[21] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[20] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[19] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[18] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[17] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[16] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[15] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[14] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[13] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[12] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[11] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[10] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[9] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[8] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[7] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[6] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[5] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[4] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[3] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[2] in module SL_UNIT is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[31] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[30] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[29] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[28] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[27] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[26] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[25] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[24] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[23] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[22] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[21] in module CPU_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port interface_addr[20] in module CPU_ctrl is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Synth 8-3332] Sequential element (uart_rx/FSM_onehot_status_cur_reg[2]) is unused and will be removed from module PDU_UART.
+WARNING: [Synth 8-3332] Sequential element (uart_rx/FSM_onehot_status_cur_reg[1]) is unused and will be removed from module PDU_UART.
+WARNING: [Synth 8-3332] Sequential element (uart_rx/FSM_onehot_status_cur_reg[0]) is unused and will be removed from module PDU_UART.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1449.055 ; gain = 577.094
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++------------+------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object       | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|TOP         | pdu_dmem/mem_reg | 4 K x 32(WRITE_FIRST)  | W | R |                        |   |   | Port A           | 0      | 4      | 
++------------+------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++------------+-----------------------+-----------+----------------------+------------------+
+|Module Name | RTL Object            | Inference | Size (Depth x Width) | Primitives       | 
++------------+-----------------------+-----------+----------------------+------------------+
+|pdu_kernel  | pdu_rf/reg_file_reg   | Implied   | 32 x 32              | RAM32M x 12      | 
+|cpu         | reg_file/reg_file_reg | Implied   | 32 x 32              | RAM32M x 18      | 
+|TOP         | imem/mem_reg          | Implied   | 1 K x 32             | RAM256X1S x 128  | 
+|TOP         | dmem/mem_reg          | Implied   | 1 K x 32             | RAM256X1S x 128  | 
++------------+-----------------------+-----------+----------------------+------------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1449.055 ; gain = 577.094
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:42 ; elapsed = 00:00:47 . Memory (MB): peak = 1651.723 ; gain = 779.762
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++------------+------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object       | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|TOP         | pdu_dmem/mem_reg | 4 K x 32(WRITE_FIRST)  | W | R |                        |   |   | Port A           | 0      | 4      | 
++------------+------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+
+Distributed RAM: Final Mapping Report
++------------+-----------------------+-----------+----------------------+------------------+
+|Module Name | RTL Object            | Inference | Size (Depth x Width) | Primitives       | 
++------------+-----------------------+-----------+----------------------+------------------+
+|pdu_kernel  | pdu_rf/reg_file_reg   | Implied   | 32 x 32              | RAM32M x 12      | 
+|cpu         | reg_file/reg_file_reg | Implied   | 32 x 32              | RAM32M x 18      | 
+|TOP         | imem/mem_reg          | Implied   | 1 K x 32             | RAM256X1S x 128  | 
+|TOP         | dmem/mem_reg          | Implied   | 1 K x 32             | RAM256X1S x 128  | 
++------------+-----------------------+-----------+----------------------+------------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance pdu_imem/interface_data_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance pdu_imem/interface_data_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance pdu_imem/interface_data_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance pdu_imem/interface_data_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance pdu_dmem/mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance pdu_dmem/mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance pdu_dmem/mem_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance pdu_dmem/mem_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:44 ; elapsed = 00:00:49 . Memory (MB): peak = 1660.676 ; gain = 788.715
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:47 ; elapsed = 00:00:52 . Memory (MB): peak = 1660.676 ; gain = 788.715
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:47 ; elapsed = 00:00:52 . Memory (MB): peak = 1660.676 ; gain = 788.715
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:47 ; elapsed = 00:00:52 . Memory (MB): peak = 1660.676 ; gain = 788.715
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:47 ; elapsed = 00:00:52 . Memory (MB): peak = 1660.676 ; gain = 788.715
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:47 ; elapsed = 00:00:52 . Memory (MB): peak = 1660.676 ; gain = 788.715
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:47 ; elapsed = 00:00:52 . Memory (MB): peak = 1660.676 ; gain = 788.715
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------+------+
+|      |Cell      |Count |
++------+----------+------+
+|1     |BUFG      |     1|
+|2     |CARRY4    |   127|
+|3     |LUT1      |    22|
+|4     |LUT2      |   133|
+|5     |LUT3      |   402|
+|6     |LUT4      |   533|
+|7     |LUT5      |   392|
+|8     |LUT6      |  1231|
+|9     |MUXF7     |    68|
+|10    |RAM256X1S |   256|
+|11    |RAM32M    |    25|
+|12    |RAM32X1D  |    10|
+|13    |RAMB36E1  |     8|
+|21    |FDRE      |   654|
+|22    |FDSE      |    22|
+|23    |IBUF      |     2|
+|24    |OBUF      |     1|
++------+----------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:47 ; elapsed = 00:00:52 . Memory (MB): peak = 1660.676 ; gain = 788.715
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 92 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:41 ; elapsed = 00:00:50 . Memory (MB): peak = 1660.676 ; gain = 731.512
+Synthesis Optimization Complete : Time (s): cpu = 00:00:47 ; elapsed = 00:00:52 . Memory (MB): peak = 1660.676 ; gain = 788.715
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.075 . Memory (MB): peak = 1671.473 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 494 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1672.059 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 291 instances were transformed.
+  RAM256X1S => RAM256X1S (MUXF7(x2), MUXF8, RAMS64E(x4)): 256 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 25 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 10 instances
+
+Synth Design complete | Checksum: d260fd0a
+INFO: [Common 17-83] Releasing license: Synthesis
+113 Infos, 145 Warnings, 3 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:52 ; elapsed = 00:00:57 . Memory (MB): peak = 1672.059 ; gain = 1180.508
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+INFO: [Common 17-1381] The checkpoint 'D:/Desk/cod/lab4v3/cpu/cpu.runs/synth_1/TOP.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file TOP_utilization_synth.rpt -pb TOP_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Apr 15 00:45:10 2025...
